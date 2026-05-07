@@ -1,0 +1,1 @@
+This security system included a keypad, encoder, LiquidCrystal_I2C, and servo along with the embedded Arduino Uno based on the ATmega328P. The microcontroller I/O pins were configured using Arduino IDE 2.3.6 based on a variant of C++. I programmed each component using state variables, constants, keymaps,
